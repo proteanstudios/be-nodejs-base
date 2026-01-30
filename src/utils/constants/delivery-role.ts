@@ -1,0 +1,17 @@
+export const DELIVERY_ROLES = {
+    ADMIN_MANAGER: 'ADMIN_MANAGER',
+    FINANCE: 'FINANCE',
+    DETAIL_WASH: 'DETAIL_WASH',
+    SALES: 'SALES',
+    DELIVERY: 'DELIVERY',
+    SERVICE: 'SERVICE',
+} as const;
+
+export const DELIVERY_ROLES_NAME = {
+    [DELIVERY_ROLES.ADMIN_MANAGER]: 'Admin Manager',
+    [DELIVERY_ROLES.FINANCE]: 'Finance',
+    [DELIVERY_ROLES.DETAIL_WASH]: 'Detail/Wash',
+    [DELIVERY_ROLES.SALES]: 'Sales',
+    [DELIVERY_ROLES.DELIVERY]: 'Delivery',
+    [DELIVERY_ROLES.SERVICE]: 'Service'
+} as const;

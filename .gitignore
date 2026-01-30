@@ -1,0 +1,18 @@
+# Env
+.env
+
+# Folder
+build/
+node_modules/
+
+src/logs/
+
+# File
+yarn.lock
+yarn-error.log
+package-lock.json
+
+storage/*
+.vscode/
+pnpm-lock.yaml
+
